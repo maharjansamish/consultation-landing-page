@@ -105,17 +105,33 @@ button, input, textarea { font: inherit; }
 .form-contact a:hover { color: var(--cyan); }
 .form-contact a span { color: var(--violet); padding-left: 6px; }
 .consultation-form { background: var(--form-bg); color: var(--form-ink); border: 1px solid rgba(141, 90, 244, .5); padding: 30px; }
-#mlb2-49138889.ml-form-embedContainer { display: block; width: 100%; margin: 0; }
-#mlb2-49138889 .ml-form-embedWrapper, #mlb2-49138889 .ml-form-embedBody { display: block; width: 100%; max-width: none; padding: 0; background: transparent; }
-#mlb2-49138889 .ml-form-embedBody form { width: 100%; margin: 0; }
-#mlb2-49138889 .ml-form-fieldRow { min-width: 0; margin: 0; }
-#mlb2-49138889 .ml-field-group { display: flex; min-width: 0; flex-direction: column; gap: 8px; }
-#mlb2-49138889 .ml-field-group.ml-error input, #mlb2-49138889 .ml-field-group.ml-error textarea { border-color: #a73555; }
-#mlb2-49138889 .ml-form-recaptcha { grid-column: 1 / -1; max-width: 100%; margin: 14px 0 18px; overflow: hidden; }
-#mlb2-49138889 .ml-form-embedSubmit { width: 100%; }
-#mlb2-49138889 .ml-form-successBody { padding: 20px; color: var(--form-ink); background: var(--form-bg); }
-#mlb2-49138889 .ml-form-successContent h4 { margin: 0 0 8px; }
-#mlb2-49138889 .ml-form-successContent p { margin: 0; }
+.mailerlite-form-shell .ml-embedded { width: 100%; }
+.mailerlite-form-shell .ml-form-embedContainer { display: block !important; width: 100% !important; margin: 0 !important; }
+.mailerlite-form-shell .ml-form-embedWrapper, .mailerlite-form-shell .ml-form-embedBody { display: block !important; width: 100% !important; max-width: none !important; padding: 0 !important; background: transparent !important; }
+.mailerlite-form-shell .ml-form-embedBody form { width: 100% !important; margin: 0 !important; }
+.mailerlite-form-shell .ml-form-formContent { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 21px 18px !important; margin: 0 !important; width: 100% !important; }
+.mailerlite-form-shell .ml-form-fieldRow { min-width: 0; margin: 0 !important; }
+.mailerlite-form-shell .ml-form-fieldRow:has(.ml-field-name) { grid-column: 1; grid-row: 1; }
+.mailerlite-form-shell .ml-form-fieldRow:has(.ml-field-email) { grid-column: 2; grid-row: 1; }
+.mailerlite-form-shell .ml-form-fieldRow:has(.ml-field-phone) { grid-column: 1; grid-row: 2; }
+.mailerlite-form-shell .ml-form-fieldRow:has(.ml-field-company) { grid-column: 2; grid-row: 2; }
+.mailerlite-form-shell .ml-form-fieldRow:has(.ml-field-website_or_facebook_page), .mailerlite-form-shell .ml-form-fieldRow:has(.ml-field-anything_you_want_to_tell_us) { grid-column: 1 / -1; }
+.mailerlite-form-shell .ml-field-group { display: flex; min-width: 0; flex-direction: column; gap: 8px; }
+.mailerlite-form-shell .ml-field-group label { font-size: 11px !important; font-weight: 600 !important; color: #28263c !important; font-family: inherit !important; }
+.mailerlite-form-shell .ml-field-group input, .mailerlite-form-shell .ml-field-group textarea { width: 100% !important; min-height: 52px !important; border: 1px solid #cfccdb !important; border-radius: 0 !important; background: #fff !important; padding: 13px 15px !important; color: var(--form-ink) !important; font-size: 13px !important; font-family: inherit !important; box-sizing: border-box !important; }
+.mailerlite-form-shell .ml-field-group textarea { resize: vertical; min-height: 112px !important; line-height: 1.6 !important; }
+.mailerlite-form-shell .ml-field-group input:focus, .mailerlite-form-shell .ml-field-group textarea:focus { border-color: #7357c6 !important; box-shadow: 0 0 0 3px rgba(115, 87, 198, .14) !important; outline: none !important; }
+.mailerlite-form-shell .ml-field-group.ml-error input, .mailerlite-form-shell .ml-field-group.ml-error textarea { border-color: #a73555 !important; }
+.mailerlite-form-shell .ml-form-embedPermissions { margin: 17px 0 9px !important; }
+.mailerlite-form-shell .ml-form-embedPermissions p { color: #555368 !important; font-size: 11px !important; line-height: 1.5 !important; margin: 0 !important; font-family: inherit !important; }
+.mailerlite-form-shell .ml-form-recaptcha { grid-column: 1 / -1; max-width: 100%; margin: 14px 0 18px !important; overflow: hidden; }
+.mailerlite-form-shell .ml-form-embedSubmit { width: 100% !important; }
+.mailerlite-form-shell .ml-form-embedSubmit button.primary { width: 100% !important; min-height: 57px !important; border: 1px solid rgba(210, 199, 255, .42) !important; border-radius: 0 !important; background: linear-gradient(110deg, var(--cyan), var(--violet), var(--pink)) !important; color: #fff !important; font-family: inherit !important; font-size: 11px !important; font-weight: 700 !important; letter-spacing: .1em !important; text-transform: uppercase !important; cursor: pointer; }
+.mailerlite-form-shell .ml-form-successBody { padding: 20px !important; color: var(--form-ink) !important; background: var(--form-bg) !important; }
+.mailerlite-form-shell .ml-form-successContent h4 { margin: 0 0 8px !important; }
+.mailerlite-form-shell .ml-form-successContent p { margin: 0 !important; }
+.mailerlite-form-shell .form-status { min-height: 16px; margin: 8px 0 0; color: #555368; font-size: 12px; }
+.mailerlite-form-shell .form-status.form-error { color: #8b243f; }
 .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 21px 18px; }
 .field { display: flex; flex-direction: column; gap: 8px; }
 .field label { font-size: 11px; font-weight: 600; color: #28263c; }
@@ -209,6 +225,8 @@ button, input, textarea { font: inherit; }
   .form-contact { margin-top: 28px; }
   .consultation-form { padding: 22px 18px; }
   .form-grid { grid-template-columns: 1fr; gap: 17px; }
+  .mailerlite-form-shell .ml-form-formContent { grid-template-columns: 1fr; gap: 17px !important; }
+  .mailerlite-form-shell .ml-form-fieldRow { grid-column: 1 / -1 !important; grid-row: auto !important; }
   .full-span { grid-column: auto; }
   .field input { min-height: 54px; }
   .field textarea { min-height: 110px; }
@@ -219,6 +237,11 @@ button, input, textarea { font: inherit; }
   .thankyou-main { padding: 69px 0 76px; }
   .thankyou-copy { font-size: 13px; }
   .button-whatsapp { font-size: 9px; }
+}
+
+@media (max-width: 480px) {
+  .mailerlite-form-shell .ml-form-recaptcha { width: 220px !important; }
+  .mailerlite-form-shell .g-recaptcha { transform: scale(.78); -webkit-transform: scale(.78); transform-origin: 0 0; -webkit-transform-origin: 0 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
