@@ -105,6 +105,17 @@ button, input, textarea { font: inherit; }
 .form-contact a:hover { color: var(--cyan); }
 .form-contact a span { color: var(--violet); padding-left: 6px; }
 .consultation-form { background: var(--form-bg); color: var(--form-ink); border: 1px solid rgba(141, 90, 244, .5); padding: 30px; }
+#mlb2-49138889.ml-form-embedContainer { display: block; width: 100%; margin: 0; }
+#mlb2-49138889 .ml-form-embedWrapper, #mlb2-49138889 .ml-form-embedBody { display: block; width: 100%; max-width: none; padding: 0; background: transparent; }
+#mlb2-49138889 .ml-form-embedBody form { width: 100%; margin: 0; }
+#mlb2-49138889 .ml-form-fieldRow { min-width: 0; margin: 0; }
+#mlb2-49138889 .ml-field-group { display: flex; min-width: 0; flex-direction: column; gap: 8px; }
+#mlb2-49138889 .ml-field-group.ml-error input, #mlb2-49138889 .ml-field-group.ml-error textarea { border-color: #a73555; }
+#mlb2-49138889 .ml-form-recaptcha { grid-column: 1 / -1; max-width: 100%; margin: 14px 0 18px; overflow: hidden; }
+#mlb2-49138889 .ml-form-embedSubmit { width: 100%; }
+#mlb2-49138889 .ml-form-successBody { padding: 20px; color: var(--form-ink); background: var(--form-bg); }
+#mlb2-49138889 .ml-form-successContent h4 { margin: 0 0 8px; }
+#mlb2-49138889 .ml-form-successContent p { margin: 0; }
 .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 21px 18px; }
 .field { display: flex; flex-direction: column; gap: 8px; }
 .field label { font-size: 11px; font-weight: 600; color: #28263c; }
@@ -118,8 +129,6 @@ button, input, textarea { font: inherit; }
 .full-span { grid-column: 1 / -1; }
 .full-span .field { gap: 8px; }
 .privacy-note { font-size: 11px; color: #555368; margin: 17px 0 9px; }
-.demo-note { font-size: 11px; line-height: 1.6; color: #3f3b55; background: #e9e5f2; border-left: 2px solid #7558c5; padding: 11px 13px; margin: 0 0 18px; }
-.demo-note span { color: #6243b1; margin-right: 6px; }
 .submit-button { width: 100%; border: 1px solid rgba(210, 199, 255, .42); cursor: pointer; min-height: 57px; }
 .submit-button:disabled { opacity: .72; cursor: wait; transform: none; }
 .form-status { min-height: 16px; margin: 8px 0 0; color: #8b243f; font-size: 12px; }
