@@ -16,5 +16,12 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><head><Script id="mailerLite-universal" strategy="afterInteractive">{`(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');ml('account','2828533');`}</Script></head><body>{children}</body></html>;
+  return <html lang="en"><head>
+    <Script id="mailerLite-universal" strategy="afterInteractive">{`(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');ml('account','2828533');`}</Script>
+    <Script id="meta-pixel" strategy="afterInteractive">{`!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','4661201594137043');fbq('track','PageView');`}</Script>
+  </head><body>
+    {/* eslint-disable-next-line @next/next/no-img-element -- Meta Pixel noscript tracking beacon. */}
+    <noscript><img height={1} width={1} style={{ display: "none" }} alt="" src="https://www.facebook.com/tr?id=4661201594137043&ev=PageView&noscript=1" /></noscript>
+    {children}
+  </body></html>;
 }
