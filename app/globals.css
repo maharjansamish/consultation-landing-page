@@ -111,6 +111,7 @@ button, input, textarea { font: inherit; }
 .mailerlite-form-shell .ml-form-embedBody form { width: 100% !important; margin: 0 !important; }
 .mailerlite-form-shell .ml-form-formContent { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 21px 18px !important; margin: 0 !important; width: 100% !important; }
 .mailerlite-form-shell .ml-form-fieldRow { min-width: 0; margin: 0 !important; }
+.mailerlite-form-shell .ml-form-fieldRow:has(input[type="checkbox"]) { display: none !important; }
 .mailerlite-form-shell .ml-form-fieldRow:has(.ml-field-name) { grid-column: 1; grid-row: 1; }
 .mailerlite-form-shell .ml-form-fieldRow:has(.ml-field-email) { grid-column: 2; grid-row: 1; }
 .mailerlite-form-shell .ml-form-fieldRow:has(.ml-field-phone) { grid-column: 1; grid-row: 2; }
